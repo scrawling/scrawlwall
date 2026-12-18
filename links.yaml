@@ -1,0 +1,147 @@
+# Links, in display order. A URL is all an entry needs —
+# everything else is optional and overrides what the fetch found.
+#
+# This repo's list is my own reading list. Replace it with yours.
+#
+# - url: https://example.com/
+#   tags: [music, friend]
+#   note: "My own one-liner; shown instead of the scraped description."
+#   title: "Override"                      # optional
+#   description: "Override"                # optional
+#   image: /img/links/x.jpg                # optional, self-hosted
+#   feed: https://example.com/feed.xml     # optional
+
+- url: https://innerreel.xyz/
+  tags: [music]
+  note: "Label for my music projects (Hank Scrawl, Ash in Orbit, Split Crown) and a place for fragments."
+
+- url: https://krita.org/en/
+  tags: [art, open-source]
+  title: "Krita"
+  note: "The brush engine I use. Free, and better than paid. The image for this link is one I painted using Krita."
+  image: /img/links/stampede.jpg
+
+- url: https://www.eff.org/
+  tags: [reading]
+  feed: https://www.eff.org/rss.xml
+  note: "EFF — the reason some of your rights still exist online."
+
+- url: https://outsiderart.co.uk/
+  tags: [art]
+  feed: https://outsiderart.co.uk/feed/
+  note: "I like viewing the art and info from this site when I find time. Great gem."
+
+- url: https://daily.bandcamp.com/
+  tags: [music]
+  feed: https://daily.bandcamp.com/feed
+  note: "Bandcamp's writing desk. Independent music, still the point."
+
+- url: https://sive.rs/
+  tags: [reading]
+  feed: https://sive.rs/feed.xml
+  note: "Short essays, notes, and books."
+
+- url: https://rawvision.com/
+  tags: [art]
+  note: "Raw Vision — outsider art, the real thing."
+  image: /img/links/raw-vision.png
+
+- url: https://disquiet.com/
+  tags: [music]
+  feed: https://disquiet.com/feed/
+  note: "Ambient and sound art, written about like it matters."
+
+- url: https://idlewords.com/
+  tags: [reading]
+  feed: https://idlewords.com/index.xml
+  note: "Pinboard's one-man show. Rude, funny, and right about gatekeepers."
+
+- url: https://www.thewire.co.uk/
+  tags: [music]
+  feed: https://www.thewire.co.uk/home/rss
+  note: "Experimental music since 1982. Still essential."
+
+- url: https://kottke.org/
+  tags: [reading]
+  feed: https://feeds.kottke.org/main
+  note: "The original link blog, still finding good things daily."
+
+- url: https://sfconservancy.org/
+  tags: [open-source]
+  note: "They defend open-source projects in court. Quiet, essential work."
+
+- url: https://craigmod.com/
+  tags: [reading]
+  feed: https://craigmod.com/index.xml
+  note: "I read him for the walking and Japan pieces; I stay for the craft."
+
+- url: https://deadbeef.sourceforge.io/
+  tags: [music, open-source]
+  note: "A music player with no opinions except playing your files."
+
+- url: https://www.themarginalian.org/
+  tags: [reading]
+  feed: https://feeds.feedburner.com/brainpickings/rss
+  note: "Popova on books, art, and making. Long, worth it."
+
+- url: https://pluralistic.net/
+  tags: [reading]
+  title: "Pluralistic"
+  feed: https://pluralistic.net/feed/
+  note: "Doctorow on monopolies, locking us in, and prying us back out."
+
+- url: https://blog.trailofbits.com/
+  tags: [open-source]
+  title: "Trail of Bits"
+  feed: https://blog.trailofbits.com/index.xml
+  note: "Security engineering from the people who find the bugs."
+
+- url: https://robinsloan.com/
+  tags: [reading]
+  feed: https://www.robinsloan.com/feed.xml
+  note: "Novelist and maker. Notes from both sides."
+
+- url: https://wiby.me/
+  tags: [reading]
+  title: "Wiby"
+  note: "A search engine for the small, old web."
+
+- url: https://maggieappleton.com/
+  tags: [reading]
+  feed: https://maggieappleton.com/rss.xml
+  note: "Digital gardens and drawings about how we think online."
+
+- url: https://blog.torproject.org/
+  tags: [open-source]
+  feed: https://blog.torproject.org/feed.xml
+  note: "The Tor Project's own writing — releases, censorship, and what anonymity costs."
+
+- url: https://www.schneier.com/
+  tags: [reading]
+  title: "Schneier on Security"
+  feed: "https://www.schneier.com/feed/atom/"
+  note: "Security, power, and who gets to hold the keys. Schneier's been right for a long time."
+
+- url: https://krebsonsecurity.com/
+  tags: [reading]
+  feed: https://krebsonsecurity.com/feed/
+  note: "Breach and cybercrime reporting with the receipts attached."
+
+- url: https://citizenlab.ca/
+  tags: [reading]
+  note: "Spyware and surveillance investigations, receipts included."
+
+- url: https://signal.org/blog/
+  tags: [reading]
+  title: "Signal"
+  feed: https://signal.org/blog/rss.xml
+  note: "The people who built the protocol, writing about why it works the way it does."
+
+- url: https://folkartmuseum.org/
+  tags: [art]
+  note: "American folk art and self-taught artists — the stuff the art world usually skips."
+
+- url: "https://hyperallergic.com/"
+  tags: ["art"]
+  feed: "https://hyperallergic.com/latest/rss/"
+  note: "Art criticism and art-world reporting, with opinions and a working feed."

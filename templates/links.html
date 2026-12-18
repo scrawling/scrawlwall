@@ -1,0 +1,113 @@
+<section class="links-page">
+  <header class="links-head">
+    <h1 class="links-title{% if not current_tag %} links-sr{% endif %}">{{ heading }}</h1>
+    {% if intro %}<p class="links-intro">{{ intro }}</p>{% endif %}
+    {% if all_tags %}
+    <div class="links-tools">
+      <input class="links-search" type="search"
+             placeholder="Search {{ links|length }} links…"
+             aria-label="Search links" autocomplete="off">
+      <p class="links-count" role="status" aria-live="polite">{{ links|length }}{% if total and total != links|length %} of {{ total }}{% endif %} link{{ "" if links|length == 1 else "s" }}</p>
+    </div>
+
+    <ul class="links-tags">
+      <li><a class="links-tag{% if not current_tag %} is-active{% endif %}"
+             href="{{ base }}">All</a></li>
+      {% for tag in all_tags %}
+      <li><a class="links-tag{% if current_tag == tag.slug %} is-active{% endif %}"
+             href="{{ base }}tag/{{ tag.slug }}/">{{ tag.name }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </header>
+
+  <div class="links-grid">
+    {% for link in links %}
+    <article class="link-card"
+             data-search="{{ (link.title ~ ' ' ~ link.host ~ ' ' ~ link.description ~ ' ' ~ (link.tags|join(' ')))|lower }}">
+      {% if link.image %}
+      <a class="link-card-media" href="{{ link.url }}" target="_blank" rel="noopener"
+         tabindex="-1" aria-hidden="true">
+        <img src="{{ link.image }}" alt="" loading="lazy" decoding="async">
+      </a>
+      {% else %}
+      <div class="link-card-media link-card-media-empty" aria-hidden="true">
+        <span>{{ link.title[:1] }}</span>
+      </div>
+      {% endif %}
+
+      <div class="link-card-body">
+        <div class="link-card-title">
+          <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+        </div>
+        <div class="link-card-host">{{ link.host }}</div>
+        {% if link.description %}
+        <p class="link-card-desc">{{ link.description }}</p>
+        {% endif %}
+        <div class="link-card-foot">
+          {% if link.feed %}
+          <a class="link-action" href="{{ link.feed }}" target="_blank" rel="noopener">RSS</a>
+          {% endif %}
+          {% if not link.ok %}
+          <span class="link-stale">last seen {{ link.fetched or "—" }}</span>
+          {% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% if prev_url or next_url %}
+  <nav class="links-pager" aria-label="Pagination">
+    {% if prev_url %}<a class="links-page-link" href="{{ prev_url }}" rel="prev">← Previous</a>{% endif %}
+    {% if next_url %}<a class="links-page-link links-page-link--next" href="{{ next_url }}" rel="next">Next →</a>{% endif %}
+  </nav>
+  {% endif %}
+
+
+  {% if snippet %}
+  <footer class="links-back">
+    <h2 class="links-back-title">Link back</h2>
+    <p class="links-back-note">Put this on your own site:</p>
+    <pre><code>{{ snippet }}</code></pre>
+    {% if why_url %}
+    <p class="links-why">Why this exists: <a href="{{ why_url }}" target="_blank" rel="noopener">{{ why_text }}</a></p>
+    {% endif %}
+    <p class="links-credit">
+      <img class="links-credit-mark" src="/img/favicon.svg" width="16" height="16" alt="">
+      Built with <a href="{{ credit_url }}" target="_blank" rel="noopener">{{ credit_name }}</a>
+    </p>
+  </footer>
+  {% endif %}
+</section>
+
+<script>
+  (function () {
+    var input = document.querySelector(".links-search");
+    var count = document.querySelector(".links-count");
+    if (!input || !count) return;
+
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".link-card"));
+    var total = cards.length;
+
+    function apply() {
+      var terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var shown = 0;
+
+      cards.forEach(function (card) {
+        var hay = card.getAttribute("data-search") || "";
+        var hit = terms.every(function (term) { return hay.indexOf(term) !== -1; });
+        card.hidden = !hit;
+        if (hit) shown += 1;
+      });
+
+      count.textContent = terms.length
+        ? shown + " of " + total + " links"
+        : total + " link" + (total === 1 ? "" : "s");
+    }
+
+    input.addEventListener("input", apply);
+    input.addEventListener("search", apply);
+  })();
+</script>
+

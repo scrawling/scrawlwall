@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="stylesheet" href="/css/links.css">
+  <script>
+    try {
+      if (localStorage.getItem("scrawlwall-theme") === "light") {
+        document.documentElement.dataset.theme = "light";
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body class="links-standalone">
+  <nav class="links-nav">
+    <a class="links-logo" href="{{ site }}/">{{ name }}</a>
+    <div class="links-nav-right">
+      {% if home_url %}<a href="{{ home_url }}">{{ home_label }} ↗</a>{% endif %}
+      {% if has_feeds %}<a href="/links.opml">OPML</a>{% endif %}
+      <button class="links-theme" type="button" role="switch"
+              aria-checked="false" aria-label="Light theme"></button>
+    </div>
+  </nav>
+
+  <main class="links-shell">
+{{ content|safe }}
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.querySelector(".links-theme");
+      if (!button) return;
+
+      button.setAttribute(
+        "aria-checked", root.dataset.theme === "light" ? "true" : "false"
+      );
+
+      button.addEventListener("click", function () {
+        var isLight = root.dataset.theme === "light";
+        if (isLight) delete root.dataset.theme;
+        else root.dataset.theme = "light";
+        button.setAttribute("aria-checked", isLight ? "false" : "true");
+        try {
+          localStorage.setItem("scrawlwall-theme", isLight ? "dark" : "light");
+        } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
