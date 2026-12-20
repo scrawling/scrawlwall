@@ -26,9 +26,8 @@
   feed: https://www.eff.org/rss.xml
   note: "EFF — the reason some of your rights still exist online."
 
-- url: https://outsiderart.co.uk/
-  tags: [art]
-  feed: https://outsiderart.co.uk/feed/
+- url: https://outsiderart.co.uk/artists/
+  tags: [art, reading]
   note: "I like viewing the art and info from this site when I find time. Great gem."
 
 - url: https://daily.bandcamp.com/
@@ -44,7 +43,7 @@
 - url: https://rawvision.com/
   tags: [art]
   note: "Raw Vision — outsider art, the real thing."
-  image: /img/links/raw-vision.png
+  image: /img/links/raw-vision.jpg
 
 - url: https://disquiet.com/
   tags: [music]
@@ -56,6 +55,11 @@
   feed: https://idlewords.com/index.xml
   note: "Pinboard's one-man show. Rude, funny, and right about gatekeepers."
 
+- url: https://wiby.me/
+  tags: [reading]
+  title: "Wiby"
+  note: "A search engine for the small, old web."
+
 - url: https://sfconservancy.org/
   tags: [open-source]
   note: "They defend open-source projects in court. Quiet, essential work."
@@ -64,10 +68,6 @@
   tags: [reading]
   feed: https://craigmod.com/index.xml
   note: "I read him for the walking and Japan pieces; I stay for the craft."
-
-- url: https://deadbeef.sourceforge.io/
-  tags: [music, open-source]
-  note: "A music player with no opinions except playing your files."
 
 - url: https://www.themarginalian.org/
   tags: [reading]
@@ -91,11 +91,6 @@
   feed: https://www.robinsloan.com/feed.xml
   note: "Novelist and maker. Notes from both sides."
 
-- url: https://wiby.me/
-  tags: [reading]
-  title: "Wiby"
-  note: "A search engine for the small, old web."
-
 - url: https://maggieappleton.com/
   tags: [reading]
   feed: https://maggieappleton.com/rss.xml
@@ -109,13 +104,10 @@
 - url: https://www.schneier.com/
   tags: [reading]
   title: "Schneier on Security"
-  feed: "https://www.schneier.com/feed/atom/"
+  feed: https://www.schneier.com/feed/atom/
+  image: /img/links/schneier.jpg
   note: "Security, power, and who gets to hold the keys. Schneier's been right for a long time."
-
-- url: https://krebsonsecurity.com/
-  tags: [reading]
-  feed: https://krebsonsecurity.com/feed/
-  note: "Breach and cybercrime reporting with the receipts attached."
+  # image: photo by Rama, Wikimedia Commons, CC BY-SA 2.0 FR
 
 - url: https://citizenlab.ca/
   tags: [reading]
@@ -130,3 +122,52 @@
 - url: https://folkartmuseum.org/
   tags: [art]
   note: "American folk art and self-taught artists — the stuff the art world usually skips."
+
+- url: https://shellsharks.com/
+  tags: [reading]
+  feed: "https://shellsharks.com/feeds/all-feed.xml"
+  note: "Writings on infosec, technology and life"
+
+- url: https://deadbeef.sourceforge.io/
+  tags: [music, open-source]
+  note: "A music player with no opinions except playing your files."
+  image: /img/links/deadbeef.webp
+
+- url: https://krebsonsecurity.com/
+  tags: [reading]
+  feed: https://krebsonsecurity.com/feed/
+  image: /img/links/krebs.jpg
+  note: "Breach and cybercrime reporting with the receipts attached."
+
+- url: https://publicdomainreview.org/
+  tags: [art, public-domain]
+  feed: "https://publicdomainreview.org/rss.xml"
+  image: /img/links/the-public-domain-review.webp
+  note: "Dedicated to the exploration of curious and compelling works from the history of art, literature, and ideas – focusing on works now fallen into the public domain."
+
+- url: https://pdimagearchive.org/galleries/all/random/
+  tags: [art, reading, public-domain]
+  image: /img/links/public-domain-image-archive.jpg
+  note: "Random pluck from the public-domain image archive."
+  title: "Public Domain Image Archive"
+
+- url: https://www.artic.edu/collection?is_public_domain=1
+  tags: [art, public-domain]
+  title: "Art Institute of Chicago"
+  image: /img/links/artic.jpg
+  note: "Explore thousands of artworks in this museum's collection from all walks of life, as well as their books, writings, reference materials, and other resources."
+
+- url: https://www.clevelandart.org/open-access
+  tags: [art, public-domain]
+  title: "Cleveland Museum of Art"
+  image: /img/links/cleveland.jpg
+  note: "More than half the collection, free to download and remix."
+
+- url: https://www.loc.gov/free-to-use/
+  tags: [art, public-domain, reading]
+  note: "Rights-free sets from the Library of Congress — posters, prints, photos, maps."
+
+- url: https://www.oldbookillustrations.com/
+  tags: [art, public-domain]
+  feed: https://www.oldbookillustrations.com/illustrations/feed/
+  note: "Restored scans from old books. Engravings, ornaments, plants, and things stranger."

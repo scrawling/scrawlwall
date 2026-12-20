@@ -1,16 +1,4 @@
 {
-  "https://100r.co/": {
-    "checked": "2026-12-17",
-    "description": "Hundred Rabbits is a software studio aboard a sailboat.",
-    "error": "",
-    "feed": "http://100r.ca/links/rss.xml",
-    "fetched": "2026-12-17",
-    "final_url": "https://100r.co/",
-    "image": "/img/links/7864b1c8bd95.jpg",
-    "ok": true,
-    "title": "Hundred Rabbits",
-    "url": "https://100r.co/"
-  },
   "https://blog.torproject.org/": {
     "checked": "2026-12-18",
     "description": "",
@@ -34,30 +22,6 @@
     "ok": true,
     "title": "The Trail of Bits Blog",
     "url": "https://blog.trailofbits.com/"
-  },
-  "https://boldn.com/": {
-    "checked": "2026-12-17",
-    "description": "BOLDN, currently featuring INITIATION, an ongoing series.",
-    "error": "",
-    "feed": "",
-    "fetched": "2026-12-17",
-    "final_url": "https://boldn.com/",
-    "image": "/img/links/68ad73ff5997.jpg",
-    "ok": true,
-    "title": "BOLDN",
-    "url": "https://boldn.com/"
-  },
-  "https://cameronsworld.net/": {
-    "checked": "2026-12-17",
-    "description": "\ud83c\udf0d A web-collage of text and images excavated from the buried neighbourhoods of GeoCities.",
-    "error": "",
-    "feed": "",
-    "fetched": "2026-12-17",
-    "final_url": "https://www.cameronsworld.net/",
-    "image": "/img/links/e182b9f9d28d.png",
-    "ok": true,
-    "title": "Cameron's World",
-    "url": "https://cameronsworld.net/"
   },
   "https://citizenlab.ca/": {
     "checked": "2026-12-17",
@@ -102,7 +66,7 @@
     "feed": "https://deadbeef.sourceforge.io/rss.rss",
     "fetched": "2026-12-17",
     "final_url": "https://deadbeef.sourceforge.io/",
-    "image": "/img/links/19083e5bec4e.webp",
+    "image": "",
     "ok": true,
     "title": "DeaDBeeF",
     "url": "https://deadbeef.sourceforge.io/"
@@ -131,29 +95,6 @@
     "title": "American Folk Art Museum",
     "url": "https://folkartmuseum.org/"
   },
-  "https://gifcities.org/": {
-    "checked": "2026-12-17",
-    "description": "",
-    "error": "",
-    "feed": "",
-    "fetched": "2026-12-17",
-    "final_url": "https://gifcities.org/",
-    "ok": true,
-    "title": "Rate limit reached",
-    "url": "https://gifcities.org/"
-  },
-  "https://hankscrawl.com/": {
-    "checked": "2026-12-17",
-    "description": "Singer-songwriter and artist. Writing, recording, and creating as much as I can before the final cut.",
-    "error": "",
-    "feed": "https://hankscrawl.com/words/feed.xml",
-    "fetched": "2026-12-17",
-    "final_url": "https://hankscrawl.com/",
-    "image": "/img/links/39499d811f3a.jpg",
-    "ok": true,
-    "title": "Hank Scrawl",
-    "url": "https://hankscrawl.com/"
-  },
   "https://idlewords.com/": {
     "checked": "2026-12-17",
     "description": "",
@@ -178,38 +119,14 @@
     "title": "INNER REEL",
     "url": "https://innerreel.xyz/"
   },
-  "https://joplinapp.org/.": {
-    "checked": "2026-12-17",
-    "description": "Joplin, the open source note-taking application",
-    "error": "",
-    "feed": "https://joplinapp.org/rss.xml",
-    "fetched": "2026-12-17",
-    "final_url": "https://joplinapp.org/.",
-    "image": "/img/links/7483083c0123.png",
-    "ok": true,
-    "title": "Joplin website",
-    "url": "https://joplinapp.org/."
-  },
-  "https://kevquirk.com/": {
-    "checked": "2026-12-17",
-    "description": "Welcome to Kev Quirk's little corner of the internet. Here you can find out lots of information about me, how to contact me and, of course, my blog.",
-    "error": "",
-    "feed": "https://kevquirk.com/feed",
-    "fetched": "2026-12-17",
-    "final_url": "https://kevquirk.com/",
-    "image": "/img/links/6926e2638c84.png",
-    "ok": true,
-    "title": "Kev Quirk",
-    "url": "https://kevquirk.com/"
-  },
   "https://krebsonsecurity.com/": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "description": "",
     "error": "",
     "feed": "https://krebsonsecurity.com/feed/",
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-20",
     "final_url": "https://krebsonsecurity.com/",
-    "image": "/img/links/bfa92424d216.png",
+    "image": "",
     "ok": true,
     "title": "Krebs on Security",
     "url": "https://krebsonsecurity.com/"
@@ -238,34 +155,29 @@
     "title": "Maggie Appleton",
     "url": "https://maggieappleton.com/"
   },
-  "https://manuelmoreale.com/": {
-    "checked": "2026-12-17",
-    "description": "I finally had time to do some small upgrades to this website. I had a series of items sitting in my to-do list for months, and it feels nice to have \u2026",
-    "error": "",
-    "feed": "https://manuelmoreale.com/feed/rss",
-    "fetched": "2026-12-17",
-    "final_url": "https://manuelmoreale.com/thoughts/the-website-s-maintenance-post",
-    "ok": true,
-    "title": "The website\u2019s maintenance post",
-    "url": "https://manuelmoreale.com/"
-  },
-  "https://news.ycombinator.com/": {
-    "checked": "2026-12-17",
-    "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)",
-    "ok": false,
-    "url": "https://news.ycombinator.com/"
-  },
-  "https://outsiderart.co.uk/": {
-    "checked": "2026-12-17",
+  "https://outsiderart.co.uk/artists/": {
+    "checked": "2026-12-20",
     "description": "",
     "error": "",
     "feed": "https://outsiderart.co.uk/feed/",
-    "fetched": "2026-12-17",
-    "final_url": "https://outsiderart.co.uk/",
-    "image": "/img/links/9b6e3ee808aa.jpg",
+    "fetched": "2026-12-20",
+    "final_url": "https://outsiderart.co.uk/artists/",
+    "image": "/img/links/dbb0ef2617f7.jpg",
     "ok": true,
     "title": "Henry Boxer Gallery",
-    "url": "https://outsiderart.co.uk/"
+    "url": "https://outsiderart.co.uk/artists/"
+  },
+  "https://pdimagearchive.org/galleries/all/random/": {
+    "checked": "2026-12-20",
+    "description": "",
+    "error": "",
+    "feed": "",
+    "fetched": "2026-12-20",
+    "final_url": "https://pdimagearchive.org/galleries/all/random/",
+    "image": "",
+    "ok": true,
+    "title": "All Images",
+    "url": "https://pdimagearchive.org/galleries/all/random/"
   },
   "https://pluralistic.net/": {
     "checked": "2026-12-17",
@@ -279,6 +191,18 @@
     "title": "Pluralistic: Daily links from Cory Doctorow",
     "url": "https://pluralistic.net/"
   },
+  "https://publicdomainreview.org/": {
+    "checked": "2026-12-20",
+    "description": "Online journal and not-for-profit project dedicated to the exploration of curious and compelling works from the history of art, literature, and ideas.",
+    "error": "",
+    "feed": "https://publicdomainreview.org/rss.xml",
+    "fetched": "2026-12-20",
+    "final_url": "https://publicdomainreview.org/",
+    "image": "",
+    "ok": true,
+    "title": "The Public Domain Review",
+    "url": "https://publicdomainreview.org/"
+  },
   "https://rawvision.com/": {
     "checked": "2026-12-17",
     "description": "Raw Vision is an art magazine celebrating outsider artists from around the world.",
@@ -289,12 +213,6 @@
     "ok": true,
     "title": "Raw Vision Magazine",
     "url": "https://rawvision.com/"
-  },
-  "https://rhizome.org/": {
-    "checked": "2026-12-18",
-    "error": "HTTP 403 Forbidden",
-    "ok": false,
-    "url": "https://rhizome.org/"
   },
   "https://robinsloan.com/": {
     "checked": "2026-12-17",
@@ -320,6 +238,18 @@
     "title": "Software Freedom Conservancy",
     "url": "https://sfconservancy.org/"
   },
+  "https://shellsharks.com/": {
+    "checked": "2026-12-19",
+    "description": "Writings on infosec, technology and life",
+    "error": "",
+    "feed": "https://shellsharks.com/feeds/all-feed.xml",
+    "fetched": "2026-12-19",
+    "final_url": "https://shellsharks.com/",
+    "image": "/img/links/62397846be73.png",
+    "ok": true,
+    "title": "Shellsharks",
+    "url": "https://shellsharks.com/"
+  },
   "https://signal.org/blog/": {
     "checked": "2026-12-18",
     "description": "Say \"hello\" to a nonprofit messaging and calling experience focused on your privacy, combined with all the features you expect.",
@@ -344,42 +274,6 @@
     "title": "Derek Sivers",
     "url": "https://sive.rs/"
   },
-  "https://soatok.blog/": {
-    "checked": "2026-12-18",
-    "error": "HTTP 403 Forbidden",
-    "ok": false,
-    "url": "https://soatok.blog/"
-  },
-  "https://textfiles.com/": {
-    "checked": "2026-12-17",
-    "error": "_ssl.c:1011: The handshake operation timed out",
-    "ok": false,
-    "url": "https://textfiles.com/"
-  },
-  "https://thehackernews.com/": {
-    "checked": "2026-12-17",
-    "description": "The Hacker News is the top cybersecurity news platform, delivering real-time updates, threat intelligence, data breach reports, expert analysis, and actionable insights for infose\u2026",
-    "error": "",
-    "feed": "https://feeds.feedburner.com/TheHackersNews",
-    "fetched": "2026-12-17",
-    "final_url": "https://thehackernews.com/",
-    "image": "/img/links/237d4909fb69.jpg",
-    "ok": true,
-    "title": "The Hacker News",
-    "url": "https://thehackernews.com/"
-  },
-  "https://thequietus.com/": {
-    "checked": "2026-12-17",
-    "description": "The leading independent voice in music and cultural criticism. Visit The Quietus now for reviews, news, interviews and more >",
-    "error": "",
-    "feed": "https://thequietus.com/feed/",
-    "fetched": "2026-12-17",
-    "final_url": "https://thequietus.com/",
-    "image": "/img/links/feb8b882c286.jpg",
-    "ok": true,
-    "title": "The Quietus",
-    "url": "https://thequietus.com/"
-  },
   "https://wiby.me/": {
     "checked": "2026-12-17",
     "description": "Wiby is a search engine for older style pages, lightweight and based on a subject of interest. Building a web more reminiscent of the early internet.",
@@ -391,6 +285,18 @@
     "ok": true,
     "title": "Search Engine for the Classic Web",
     "url": "https://wiby.me/"
+  },
+  "https://www.clevelandart.org/open-access": {
+    "checked": "2026-12-20",
+    "description": "The Cleveland Museum of Art is proud to be an open access institution, offering the public the ability to download, share, collaborate, remix, and reuse images and metadata of pub\u2026",
+    "error": "",
+    "feed": "",
+    "fetched": "2026-12-20",
+    "final_url": "https://www.clevelandart.org/open-access",
+    "image": "",
+    "ok": true,
+    "title": "Open Access",
+    "url": "https://www.clevelandart.org/open-access"
   },
   "https://www.eff.org/": {
     "checked": "2026-12-17",
@@ -404,29 +310,29 @@
     "title": "Electronic Frontier Foundation",
     "url": "https://www.eff.org/"
   },
-  "https://www.hopesandoval.com/home.shtml": {
-    "checked": "2026-12-17",
-    "description": "HopeSandoval.com :: The Official Website of Hope Sandoval",
+  "https://www.loc.gov/free-to-use/": {
+    "checked": "2026-12-20",
+    "description": "More than 100 sets of rights-free images are ready for you to explore and add to your own projects. The topics range widely--from Classic Children\u2019s Books and Disability Awareness\u2026",
     "error": "",
     "feed": "",
-    "fetched": "2026-12-17",
-    "final_url": "https://www.hopesandoval.com/home.shtml",
-    "image": "/img/links/2e0eda553436.gif",
+    "fetched": "2026-12-20",
+    "final_url": "https://www.loc.gov/free-to-use/",
+    "image": "/img/links/150879aa4280.png",
     "ok": true,
-    "title": "HopeSandoval.com :: The Official Website of Hope Sandoval",
-    "url": "https://www.hopesandoval.com/home.shtml"
+    "title": "Library of Congress Free to Use and Reuse",
+    "url": "https://www.loc.gov/free-to-use/"
   },
-  "https://www.privacyguides.org/": {
-    "checked": "2026-12-17",
-    "description": "Established in 2021, Privacy Guides is the largest impartial, non-profit media outlet focused on finding privacy tools and learning about protecting your digital life.",
+  "https://www.oldbookillustrations.com/": {
+    "checked": "2026-12-20",
+    "description": "Old Book Illustrations offers a wide range of public domain, royalty-free restored images scanned from old books. Searchable galleries include animals, plants, etc.",
     "error": "",
-    "feed": "https://www.privacyguides.org/rss/",
-    "fetched": "2026-12-17",
-    "final_url": "https://www.privacyguides.org/",
-    "image": "/img/links/a1790b9fb78e.png",
+    "feed": "https://www.oldbookillustrations.com/illustrations/feed/",
+    "fetched": "2026-12-20",
+    "final_url": "https://www.oldbookillustrations.com/",
+    "image": "/img/links/7346c2fe4399.jpg",
     "ok": true,
-    "title": "Privacy Guides",
-    "url": "https://www.privacyguides.org/"
+    "title": "Old Book Illustrations",
+    "url": "https://www.oldbookillustrations.com/"
   },
   "https://www.schneier.com/": {
     "checked": "2026-12-18",
@@ -434,12 +340,6 @@
     "fetched": "2026-12-17",
     "ok": true,
     "url": "https://www.schneier.com/"
-  },
-  "https://www.techdirt.com/": {
-    "checked": "2026-12-17",
-    "error": "HTTP 403 Forbidden",
-    "ok": false,
-    "url": "https://www.techdirt.com/"
   },
   "https://www.themarginalian.org/": {
     "checked": "2026-12-17",
