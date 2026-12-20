@@ -48,7 +48,8 @@ just says "last seen <date>".
     python3 -m unittest discover -s tests
 
 Pure-Python, no network: covers HTML/meta parsing, image selection, URL
-normalization, the card builder, and `links.yaml` loading and removal.
+normalization, the card builder, `links.yaml` loading, removal and writing,
+and the notices shown for entries with no snapshot.
 
 ## links.yaml
 
@@ -60,7 +61,8 @@ normalization, the card builder, and `links.yaml` loading and removal.
       image: /img/links/x.jpg          # optional, self-hosted
       feed: https://example.com/feed.xml  # optional
 
-A bare URL is a valid entry. Order in the file is order on the page.
+A bare URL is a valid entry. Order in the file is order on the page. Entries
+added by `--add` are written in this same style.
 
 The `links.yaml` in this repo is my own reading list — replace it with yours.
 

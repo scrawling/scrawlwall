@@ -7,6 +7,8 @@ Run from the repo root:
 
 import contextlib
 import io
+import json
+import yaml
 import tempfile
 import unittest
 from pathlib import Path
@@ -297,7 +299,88 @@ class DropLinkTests(unittest.TestCase):
     def test_unknown_url_returns_false(self):
         self.path.write_text("- https://a.example/\n", encoding="utf-8")
         self.assertFalse(build.drop_link("https://b.example/"))
-        self.assertEqual(len(build.load_links()), 1)            
+        self.assertEqual(len(build.load_links()), 1)
+
+class YamlScalarTests(unittest.TestCase):
+    def test_plain_values(self):
+        self.assertEqual(build.yaml_scalar("reading"), "reading")
+        self.assertEqual(build.yaml_scalar("open-source"), "open-source")
+        self.assertEqual(
+            build.yaml_scalar("https://example.com/"), "https://example.com/"
+        )
+
+    def test_quoted_values(self):
+        for value in ("art, outsider", "yes", "123", "-dash", "a: b", "x #y", ""):
+            self.assertEqual(build.yaml_scalar(value), json.dumps(value))
+
+
+class AppendLinkTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / "links.yaml"
+        self._original = build.LINKS_FILE
+        build.LINKS_FILE = self.path
+
+    def tearDown(self):
+        build.LINKS_FILE = self._original
+        self.tmp.cleanup()
+
+    def test_tags_written_plain(self):
+        build.append_link("https://example.com/", tags=["reading", "music"])
+        text = self.path.read_text(encoding="utf-8")
+        self.assertIn("  tags: [reading, music]", text)
+        self.assertNotIn('["reading"', text)
+
+    def test_url_and_feed_not_quoted(self):
+        build.append_link(
+            "https://example.com/", feed="https://example.com/feed.xml"
+        )
+        text = self.path.read_text(encoding="utf-8")
+        self.assertIn("- url: https://example.com/", text)
+        self.assertIn("  feed: https://example.com/feed.xml", text)
+
+    def test_comma_tag_is_quoted_and_round_trips(self):
+        build.append_link(
+            "https://example.com/", tags=["art, outsider", "reading"]
+        )
+        data = yaml.safe_load(self.path.read_text(encoding="utf-8"))
+        self.assertEqual(data[0]["tags"], ["art, outsider", "reading"])
+
+    def test_plain_round_trip(self):
+        build.append_link(
+            "https://example.com/", tags=["reading"], note="A, B: C # D"
+        )
+        data = yaml.safe_load(self.path.read_text(encoding="utf-8"))
+        self.assertEqual(data[0]["tags"], ["reading"])
+        self.assertEqual(data[0]["note"], "A, B: C # D")
+
+    def test_unicode_note_written_literally(self):
+        build.append_link("https://example.com/", note="a — b")
+        self.assertIn("—", self.path.read_text(encoding="utf-8"))
+
+    def test_blank_line_between_entries(self):
+        build.append_link("https://a.example/", tags=["reading"])
+        build.append_link("https://b.example/", tags=["music"])
+        text = self.path.read_text(encoding="utf-8")
+        self.assertIn("tags: [reading]\n\n- url: https://b.example/", text)
+
+class SnapshotNoticeTests(unittest.TestCase):
+    def test_hand_added_with_overrides_is_a_note(self):
+        links = [{"url": "https://x/", "title": "X", "note": "", "image": ""}]
+        out = build.snapshot_notices(links, {})
+        self.assertEqual(len(out), 1)
+        self.assertIn("note:", out[0])
+
+    def test_bare_link_still_warns_with_refresh(self):
+        links = [{"url": "https://x/", "title": "", "note": "", "image": ""}]
+        out = build.snapshot_notices(links, {})
+        self.assertIn("warning:", out[0])
+        self.assertIn("--refresh", out[0])
+
+    def test_snapshotted_link_is_silent(self):
+        links = [{"url": "https://x/", "title": "", "note": "", "image": ""}]
+        self.assertEqual(build.snapshot_notices(links, {"https://x/": {}}), [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -108,6 +108,26 @@ def slugify(value):
     return re.sub(r"[^a-z0-9]+", "-", str(value).lower()).strip("-")
 
 
+RESERVED_SCALARS = {"true", "false", "yes", "no", "on", "off", "null", "~", "y", "n"}
+BAD_START = set("-?:,[]{}#&*!|>'\"%@`")
+
+
+def yaml_scalar(value):
+    """Plain YAML when it round-trips unambiguously, else a quoted string."""
+    text = str(value)
+    plain = (
+        bool(text)
+        and text == text.strip()
+        and text[0] not in BAD_START
+        and not any(ch in text for ch in ",[]{}")
+        and not re.search(r":\s|\s#", text)
+        and "\n" not in text
+        and text.lower() not in RESERVED_SCALARS
+        and not re.fullmatch(r"[-+]?[\d._]+", text)
+    )
+    return text if plain else json.dumps(text)
+
+
 def clean(value, limit):
     text = re.sub(r"<[^>]+>", " ", str(value or ""))
     text = re.sub(r"\s+", " ", html.unescape(text)).strip()
@@ -494,13 +514,13 @@ def append_link(url, tags=None, feed="", note=""):
     if body.endswith("[]"):
         body = body[: body.rfind("[]")].rstrip("\n")
 
-    body += f"\n- url: {json.dumps(url)}\n"
+    body += f"\n\n- url: {yaml_scalar(url)}\n"
     if tags:
-        body += f"  tags: [{', '.join(json.dumps(tag) for tag in tags)}]\n"
+        body += f"  tags: [{', '.join(yaml_scalar(tag) for tag in tags)}]\n"
     if feed:
-        body += f"  feed: {json.dumps(feed)}\n"
+        body += f"  feed: {yaml_scalar(feed)}\n"
     if note:
-        body += f"  note: {json.dumps(note)}\n"
+        body += f"  note: {json.dumps(note, ensure_ascii=False)}\n"
 
     LINKS_FILE.write_text(body, encoding="utf-8")
 
@@ -614,6 +634,24 @@ def card(link, snapshot):
         "ok": meta.get("ok", True),
         "fetched": meta.get("fetched") or "",
     }
+
+
+def snapshot_notices(links, snapshot):
+    """Lines to print for entries with no cached snapshot."""
+    notices = []
+    for link in links:
+        if link["url"] in snapshot:
+            continue
+        if link["title"] or link["note"] or link["image"]:
+            notices.append(
+                f"  note: {link['url']}: no snapshot — card uses links.yaml"
+            )
+        else:
+            notices.append(
+                f"  warning: no snapshot for {link['url']} — run: "
+                f"python3 build.py --refresh {link['url']}"
+            )
+    return notices
 
 
 def write_opml(cards):
@@ -898,12 +936,8 @@ def main():
         check(links, snapshot)
         return
 
-    for link in links:
-        if link["url"] not in snapshot:
-            print(
-                f"  warning: no snapshot for {link['url']} — run: "
-                f"python3 build.py --refresh {link['url']}"
-            )
+    for line in snapshot_notices(links, snapshot):
+        print(line)
 
     if args.no_build:
         return
