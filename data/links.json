@@ -154,18 +154,6 @@
     "title": "Hank Scrawl",
     "url": "https://hankscrawl.com/"
   },
-  "https://hyperallergic.com/": {
-    "checked": "2026-12-18",
-    "description": "Sensitive to art and its discontents",
-    "error": "",
-    "feed": "https://hyperallergic.com/latest/rss/",
-    "fetched": "2026-12-18",
-    "final_url": "https://hyperallergic.com/",
-    "image": "/img/links/ae469287bfff.png",
-    "ok": true,
-    "title": "Hyperallergic",
-    "url": "https://hyperallergic.com/"
-  },
   "https://idlewords.com/": {
     "checked": "2026-12-17",
     "description": "",
@@ -213,18 +201,6 @@
     "ok": true,
     "title": "Kev Quirk",
     "url": "https://kevquirk.com/"
-  },
-  "https://kottke.org/": {
-    "checked": "2026-12-17",
-    "description": "Jason Kottke's daily links and commentary on art, science, technology, design, film, and culture since 1998.",
-    "error": "",
-    "feed": "https://feeds.kottke.org/main",
-    "fetched": "2026-12-17",
-    "final_url": "https://kottke.org/",
-    "image": "/img/links/7c7c85cb7a45.png",
-    "ok": true,
-    "title": "kottke.org",
-    "url": "https://kottke.org/"
   },
   "https://krebsonsecurity.com/": {
     "checked": "2026-12-18",
@@ -476,17 +452,5 @@
     "ok": true,
     "title": "The Marginalian",
     "url": "https://www.themarginalian.org/"
-  },
-  "https://www.thewire.co.uk/": {
-    "checked": "2026-12-17",
-    "description": "The world's greatest print and online music magazine. Independent since 1982. News, features, audio, video, shop and subscribe.",
-    "error": "",
-    "feed": "",
-    "fetched": "2026-12-17",
-    "final_url": "https://www.thewire.co.uk/home/",
-    "image": "/img/links/ec41972e6d92.jpg",
-    "ok": true,
-    "title": "The Wire Magazine",
-    "url": "https://www.thewire.co.uk/"
   }
 }

@@ -56,16 +56,6 @@
   feed: https://idlewords.com/index.xml
   note: "Pinboard's one-man show. Rude, funny, and right about gatekeepers."
 
-- url: https://www.thewire.co.uk/
-  tags: [music]
-  feed: https://www.thewire.co.uk/home/rss
-  note: "Experimental music since 1982. Still essential."
-
-- url: https://kottke.org/
-  tags: [reading]
-  feed: https://feeds.kottke.org/main
-  note: "The original link blog, still finding good things daily."
-
 - url: https://sfconservancy.org/
   tags: [open-source]
   note: "They defend open-source projects in court. Quiet, essential work."
@@ -140,8 +130,3 @@
 - url: https://folkartmuseum.org/
   tags: [art]
   note: "American folk art and self-taught artists — the stuff the art world usually skips."
-
-- url: "https://hyperallergic.com/"
-  tags: ["art"]
-  feed: "https://hyperallergic.com/latest/rss/"
-  note: "Art criticism and art-world reporting, with opinions and a working feed."
