@@ -43,13 +43,28 @@ learn is cached in `data/links.json` and `img/links/` — commit both. The build
 itself reads only those, so a site going down never breaks your page; its card
 just says "last seen <date>".
 
-## Tests
+## Security headers
 
-    python3 -m unittest discover -s tests
+Anything in `static/` (create it if you need it) is copied to the root of
+`output/`, so the deploy can ship files the page itself doesn't need:
 
-Pure-Python, no network: covers HTML/meta parsing, image selection, URL
-normalization, the card builder, `links.yaml` loading, removal and writing,
-and the notices shown for entries with no snapshot.
+    static/_headers                     -> output/_headers
+    static/_redirects                   -> output/_redirects
+    static/.well-known/security.txt     -> output/.well-known/security.txt
+
+On Cloudflare Pages (or any host that reads `_headers`), copy
+`_headers.example` to `static/_headers` and adjust:
+
+    cp _headers.example static/_headers
+
+The example sends `Content-Security-Policy-Report-Only`, so nothing is blocked
+while you check the browser console. Remove `-Report-Only` to enforce it. If
+your CSS or templates pull anything cross-origin — fonts, analytics, a favicon
+service — add those origins to `style-src` / `font-src` / `script-src` /
+`img-src`.
+
+HSTS and `X-Content-Type-Options` are usually set at the CDN level. If yours
+does that, leave them out of `_headers` rather than sending each header twice.
 
 ## links.yaml
 
@@ -76,6 +91,16 @@ The `links.yaml` in this repo is my own reading list — replace it with yours.
   and the theme switch. No framework, no build step beyond `build.py`.
 - Also written: `links.opml` (feed directory), `links.json` (data export), and
   `links.html` (a bare fragment to embed in an existing site).
+- `output/` is wiped on every build. Edit `links.yaml`, `static/`, `css/` and
+  `templates/` — never the output.
+
+## Tests
+
+    python3 -m unittest discover -s tests
+
+Pure-Python, no network: covers HTML/meta parsing, image selection, URL
+normalization, the card builder, `links.yaml` loading, removal and writing,
+and the notices shown for entries with no snapshot.
 
 ## License
 

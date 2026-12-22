@@ -1,0 +1,9 @@
+# Copy to static/_headers if you deploy behind Cloudflare Pages or
+# Workers static assets. Report-Only first: nothing is blocked until
+# you remove "-Report-Only" and have confirmed the console is clean.
+/*
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy-Report-Only: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'

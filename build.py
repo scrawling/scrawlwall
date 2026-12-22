@@ -733,6 +733,12 @@ def build(links, snapshot):
         if source.exists():
             shutil.copytree(source, OUTPUT / folder)
 
+    # Anything in static/ ships to the output root: _headers, _redirects,
+    # .well-known/security.txt, favicons — whatever the deploy needs.
+    static = ROOT / "static"
+    if static.exists():
+        shutil.copytree(static, OUTPUT, dirs_exist_ok=True)
+
     base = env.get_template("base.html")
     page = env.get_template("links.html")
 
