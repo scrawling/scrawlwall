@@ -57,7 +57,7 @@ CREDIT_URL = "https://github.com/scrawling/scrawlwall"
 HOME_URL = "https://hankscrawl.com/"
 HOME_LABEL = "Hank Scrawl"
 
-USER_AGENT = f"Scrawlwall/1.0 (+{SITE}/)"
+USER_AGENT = f"Scrawlwall/1.1 (+{SITE}/)"
 TIMEOUT = 12
 MAX_HTML = 512 * 1024
 MAX_IMAGE = 3 * 1024 * 1024
